@@ -1,0 +1,11 @@
+flask>=1.1.1
+joblib>=0.14
+numpy>=1.21
+scipy>=1.4
+scikit-learn>=0.24
+pandas>=1.0
+gunicorn>=20.0.4
+pytest>=6.0
+matplotlib>=3.1
+Jinja2>=2.11
+requests>=2.20
